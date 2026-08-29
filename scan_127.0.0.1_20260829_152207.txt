@@ -1,0 +1,5 @@
+Scan of 127.0.0.1
+Ports checked: [23, 8000]
+
+Port 23 : closed
+Port 8000 : closed
